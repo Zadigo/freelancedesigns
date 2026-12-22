@@ -237,4 +237,8 @@
 onMounted(() => {
   document.body.style.backgroundColor = '#F4F3EF'
 })
+
+onUnmounted(() => {
+  document.body.style.backgroundColor = ''
+})
 </script>
