@@ -61,10 +61,12 @@ export default defineNuxtConfig({
 
   app: {
     pageTransition: {
-      name: 'page'
+      name: 'page',
+      mode: 'out-in'
     },
     layoutTransition: {
-      name: 'layout'
+      name: 'layout',
+      mode: 'out-in'
     }
   }
 })

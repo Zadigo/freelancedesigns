@@ -22,10 +22,10 @@
         </nav>
   
         <!-- Center Brand Logo -->
-        <div class="flex items-start space-x-1.5">
+        <nuxt-link to="/" class="flex items-start space-x-1.5">
           <!-- Geometric Boffi-style Emblem -->
           <div class="w-5 h-5 border-2 border-white flex items-center justify-center mt-0.5">
-            <div class="w-2 h-2 bg-white"></div>
+            <div class="w-2 h-2 bg-white" />
           </div>
           <span class="text-xl md:text-2xl font-bold tracking-tight lowercase leading-none">
             boffi
@@ -33,7 +33,7 @@
           <span class="text-[11px] font-light tracking-tighter text-neutral-300 -mt-0.5">
             90<sup class="text-[7px] ml-0.5">yrs</sup>
           </span>
-        </div>
+        </nuxt-link>
   
         <!-- Right Navigation -->
         <nav class="flex items-center space-x-10 md:space-x-16">

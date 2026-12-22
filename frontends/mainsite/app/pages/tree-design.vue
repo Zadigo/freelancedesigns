@@ -1,6 +1,9 @@
 <template>
   <section>
-    <tree-base :items="data" />
+    <u-container>
+      <u-button to="/" label="home" />
+      <tree-base :items="data" />
+    </u-container>
   </section>
 </template>
 

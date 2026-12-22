@@ -26,15 +26,25 @@ h6 {
   font-family: 'Montserrat';
 }
 
-.page-enter-active, .page-leave-active {
+.page-enter-active {
+  transition: opacity .3s ease-in-out;
+  transition: filter .15s ease-in-out;
+  transition: transform .35s ease;
+}
+
+.page-leave-active {
   transition: all .3s ease-in-out;
 }
 
-.page-enter-to, .page-leave-from {
+.page-enter-from, .page-leave-to {
   opacity: 0;
+  filter: blur(15px);
+  transform: scale(0.95);
 }
 
-.page-enter-from,
-.page-leave-to {
+.page-enter-to,
+.page-leave-from {
   opacity: 1;
+  filter: blur(0px);
+  transform: scale(1);
 }
