@@ -6,5 +6,5 @@ export type MainTree = {
   years: string
   spouse: string
   isHeir: boolean
-  children: MainTree[]
+  children?: MainTree[]
 }
