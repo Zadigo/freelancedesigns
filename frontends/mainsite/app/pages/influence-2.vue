@@ -27,16 +27,15 @@
       </div>
     </header>
 
-    <div class="px-10 py-10">
-      <div class="grid grid-cols-12 pt-10 pb-20">
-        <h2 class="font-bold text-5xl leading-14 col-span-9">
-          What would you like <br /> <span class="font-light">to feel better about</span>
-        </h2>
-        
-        <p class="font-sm font-light col-span-3">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nobis sed laudantium minima.
-        </p>
-      </div>
+    <influencertwo-two-title-grid>
+      <template #title>
+        <!-- What would you like <br /> <span class="font-light">to feel better about</span> -->
+        <influencertwo-broken-title leading="What would you like" trailing="to feel better about" /> 
+      </template>
+
+      <template #description>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nobis sed laudantium minima.
+      </template>
       
       <div class="grid grid-cols-4 gap-4 w-fulls">
         <motion-group :preset="VueUseMotions.FadeVisibleOnce">
@@ -44,13 +43,13 @@
             <template #title>
               Acne & Breakouts
             </template>
-
+  
             <template #description>
-              Clam, clear, balanced skin
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nobis sed laudantium minima.
             </template>
           </influencertwo-image-card>
         </motion-group>
-
+  
         <div class="col-span-4 py-5">
           <div class="flex flex-col justify-center items-center gap-2">
             <div class="space-x-2">
@@ -65,19 +64,25 @@
           </div>
         </div>
       </div>
-    </div>
+    </influencertwo-two-title-grid>
 
     <!-- Six -->
     <influencertwo-six-grid>
-      <influencertwo-image-card v-for="i in 6" :key="i" size="lg">
-        <template #title>
-          Acne & Breakouts
-        </template>
+      <template #title>
+        <influencertwo-broken-title leading="Treatments" trailing="thoughtfully chosen" />
+      </template>
 
-        <template #description>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam sed tempore quisquam eligendi nobis.
-        </template>
-      </influencertwo-image-card>
+      <template #body>
+        <influencertwo-image-card v-for="i in 6" :key="i" size="lg">
+          <template #title>
+            Acne & Breakouts
+          </template>
+  
+          <template #description>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam sed tempore quisquam eligendi nobis.
+          </template>
+        </influencertwo-image-card>
+      </template>
     </influencertwo-six-grid>
 
     <u-container>
@@ -85,9 +90,11 @@
         <div class="flex justify-between gap-5">
           <div class="flex flex-col items-center justify-center w-6/12">
             <div class="max-w-100">
-              <h2 class="text-6xl font-bold">
+              <!-- <h2 class="text-6xl font-bold">
                 Treatments <br /> <span class="font-light">thoughtfully chosen</span>
-              </h2>
+              </h2> -->
+              <influencertwo-broken-title leading="Treatments" trailing="thoughtfully chosen" />
+
               <p class="text-sm mt-10">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus distinctio reiciendis ab, ex dolorem tempore quis, sequi quibusdam laudantium at velit eveniet molestiae harum amet nihil veritatis neque debitis error!
               </p>
@@ -101,9 +108,9 @@
     </u-container>
 
     <!--  -->
-    <influencertwo-two-grid>
+    <influencertwo-two-title-grid>
       <template #title>
-        What would you like <br /> <span class="font-light">to feel better about</span>
+        <influencertwo-broken-title leading="Meet" trailing="our team of experts" />
       </template>
 
       <template #description>
@@ -130,7 +137,7 @@
           <img class="h-full w-full object-cover object-center" src="https://images.unsplash.com/photo-1585687501004-615dfdfde7f1?q=80&h=800&w=800&auto=format&fit=crop" alt="image">
         </div>
       </div>
-    </influencertwo-two-grid>
+    </influencertwo-two-title-grid>
   </section>
 </template>
 
